@@ -151,7 +151,7 @@ cd data533_group_2
    *(To verify fresh-session persistence, click **Kernel → Restart & Run All** inside the notebook.)*
 
 4. **Run the automated test suite** *(from the repository root `data533_group_2/`)*:
-   Our suite uses Python's standard library `unittest` framework (**32 tests** across unit and stored-data integration layers). For the full test strategy, coverage summary, and regression evidence, see [TEST.md](TEST.md).
+   Our suite uses Python's standard library `unittest` framework (**43 tests** across unit and stored-data integration layers). For the full test strategy, coverage summary, and regression evidence, see [TEST.md](TEST.md).
 
    - **Option 1 — Automatic Test Discovery (discovers all unit & integration tests):**
      ```bash
