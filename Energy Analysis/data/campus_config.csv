@@ -1,9 +1,0 @@
-buildingID,meterID,faculty,building_name,meter_type,area_sqm
-BLD-SCI,MTR-SCI-01,Science,Science Building,Electricity,12500
-BLD-SCI,MTR-SCI-02,Science,Science Building,Chilled Water,12500
-BLD-LIB,MTR-LIB-01,Academic,Main Library,Electricity,9800
-BLD-LIB,MTR-LIB-02,Academic,Main Library,Steam,9800
-BLD-ADM,MTR-ADM-01,Administration,Admin Tower,Electricity,6400
-BLD-ADM,MTR-ADM-02,Administration,Admin Tower,Gas,6400
-BLD-ENG,MTR-ENG-01,Engineering,Engineering Complex,Electricity,14200
-BLD-ENG,MTR-ENG-02,Engineering,Engineering Complex,Chilled Water,14200
