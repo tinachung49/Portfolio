@@ -171,7 +171,7 @@ data533_group_2/
 * **Resolution & Passing Result:** Confirmed that explicitly forwarding both buildingID and meterID is the intended contract across query, summarize, and visualize, and updated the mock assertions in test_base.py, test_barline.py, and test_heatmap.py to assert filter(buildingID=..., meterID=None) and filter(buildingID=None, meterID=...). Rerunning both test commands after the fix passed cleanly:
 
 ```text
-Ran 32 tests — OK
+Ran 43 tests — OK
 ```
 #### 2. Summarizer Metric Calculation Regression (`TestEnergySummarizer`)
 - **Test Case:** `TestEnergySummarizer.test_1d_asset_benchmarking_metrics`
