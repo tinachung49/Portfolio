@@ -1,0 +1,1 @@
+"""Test suite for the energy_analytics package."""

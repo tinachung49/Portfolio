@@ -1,0 +1,30 @@
+- **Team Member PRs:**
+  - **Shuaiyu Wu**
+    - [PR #4 - Add query subpackage with EnergyQuery and update requirements](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/4)
+    - [PR #13 - Add sample readings.csv and campus_config.csv in data/](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/13)
+    - [PR #25 - Add unit and temporary-storage tests for EnergyQuery](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/25)
+    - [PR #28 - Add TEST.md and update README with testing and Lab 3 links (#22)](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/28)
+    - [PR #40 - Add pyproject.toml, MIT LICENSE, and build artifact ignores for package](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/40)
+    - [PR #41 - Feat/query failure behavior](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/41)
+  - **Yu-Ting Chung**
+    - [PR #3 - Summarizer](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/3)
+    - [PR #14 - Add energy_demo notebook](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/14)
+    - [PR #24 - Test summarizer](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/24)
+    - [PR #27 - Update test_summarize.py](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/27)
+    - [PR #38 - Configure and verify GitHub Actions CI workflow](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/38)
+    - [PR #44 - Feat/summarizer exception handling](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/44)
+    - [PR #46 -Update README with installation and PyPI information](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/46)
+  - **Paban Chetry**
+    - [PR #1 - Added README](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/1)
+    - [PR #2 - Added requirements and gitignore files](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/2)
+    - [PR #5 - Changes for visualization](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/5)
+    - [PR #7 - Updated the README document](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/7)
+    - [PR #12 - Updated the repo with correct details](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/12)
+    - [PR #16 - Added unit tests for visualization module](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/16)
+    - [PR #26 - Integration tests](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/26)
+    - [PR #39 - Add custom exception hierarchy, visualizer failure boundaries, and unit tests](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/39)
+    - [PR #43 - added pdoc generation yml](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/43)
+- **Regression Evidence:** [Regression Evidence in TEST.md](TEST.md#regression-evidence)
+- **AI-Assisted Review Evaluation:**
+  - [PR #16](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/16)
+  - [PR #26](https://github.com/ubco-mds-2026-labs/data533_group_2/pull/26)
